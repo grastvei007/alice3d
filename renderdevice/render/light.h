@@ -19,9 +19,9 @@
 #ifndef LIGHT_H
 #define LIGHT_H
 
-#include <alice/types.h>
-#include <alice/renderdevice/Skin.hpp>
-#include <alice/math/vector.h>
+#include <framework/types.h>
+#include <renderdevice/Skin.hpp>
+#include <math/include/vector.h>
 
 ALICE_BEGIN
 

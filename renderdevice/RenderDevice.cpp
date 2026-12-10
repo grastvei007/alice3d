@@ -1,5 +1,5 @@
 //#include <alice/renderdevice/RenderDevice.hpp>
-#include <alice/renderdevice/Device.h>
+#include <renderdevice/Device.h>
 
 ALICE_BEGIN
 

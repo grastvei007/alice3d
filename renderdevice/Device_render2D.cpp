@@ -17,7 +17,7 @@
  */
 
 
-#include <alice/renderdevice/Device.h>
+#include <renderdevice/Device.h>
 #include <iostream>
 
 ALICE_BEGIN

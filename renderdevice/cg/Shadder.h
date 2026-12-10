@@ -21,10 +21,10 @@
 
 #include <GL/gl.h>
 #include <GL/glu.h>
-#include <Cg/cg.h>
-#include <Cg/cgGL.h>
-#include <alice/types.h>
-#include <alice/renderdevice/RenderDevice.hpp>
+//#include <Cg/cg.h>
+//#include <Cg/cgGL.h>
+#include <framework/types.h>
+#include <renderdevice/RenderDevice.hpp>
 
 //static CGcontext m_CgContext;
 
@@ -45,7 +45,7 @@ class Shadder : public ShadderManager{
         CGprofile m_CgVertexProfile;
         CGprofile m_CgFragmentProfile;*/
        // CGcontext m_CgContext;
-        std::map<std::string, CGprogram> m_CgPrograms;
+       /* std::map<std::string, CGprogram> m_CgPrograms; disabled for now */
        // CGprogram& CgProgram;
 };
 

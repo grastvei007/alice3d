@@ -8,10 +8,10 @@
 #ifndef OBJ_H_
 #define OBJ_H_
 
-#include <alice/types.h>
+#include <framework/types.h>
 #include <string>
 #include <vector>
-#include <alice/math/polygon.h>
+#include <math/include/polygon.h>
 
 ALICE_BEGIN
 class Obj;

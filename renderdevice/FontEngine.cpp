@@ -17,7 +17,7 @@
  */
 
 
-#include <alice/renderdevice/RenderDevice.hpp>
+#include <renderdevice/RenderDevice.hpp>
 
 
 ALICE_BEGIN

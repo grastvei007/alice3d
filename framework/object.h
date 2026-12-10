@@ -19,9 +19,9 @@
 #ifndef OBJECT_H
 #define OBJECT_H
 
-#include <alice/types.h>
-#include <alice/math/ray.h>
-#include <alice/movementcontroller.h>
+#include <framework/types.h>
+#include <math/include/ray.h>
+#include <framework/movementcontroller.h>
 ALICE_BEGIN
 
 enum ObjectId{

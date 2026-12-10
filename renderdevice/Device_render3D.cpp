@@ -16,9 +16,9 @@
  * =====================================================================================
  */
 
-#include <alice/renderdevice/Device.h>
-#include <alice/renderdevice/render/renderCube.h>
-#include <alice/renderdevice/render/renderMD2.h>
+#include <renderdevice/Device.h>
+#include <renderdevice/render/renderCube.h>
+#include <renderdevice/render/renderMD2.h>
 #if DEBUG
     #include <iostream>
 #endif

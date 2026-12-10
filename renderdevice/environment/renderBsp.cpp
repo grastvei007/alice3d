@@ -16,10 +16,10 @@
  * =====================================================================================
  */
 
-#include <alice/renderdevice/render/renderBsp.h>
+#include <renderdevice/render/renderBsp.h>
 #include <GL/gl.h>
-#include <alice/math/matrix.h>
-#include <alice/renderdevice/RenderDevice.hpp>
+#include <math/include/matrix.h>
+#include <renderdevice/RenderDevice.hpp>
 
 ALICE_BEGIN
 
@@ -142,7 +142,7 @@ int RenderBsp::findLeaf(const Vector3 &pos){
 		const Q3MAPnode &node = nodes[index];
 		const Plane &plane = planeArray[node.plane];
 
-		int classified = plane.Classify(pos);
+        int classified = (int)plane.Classify(pos);
 
 		if(classified >= 0){ // in front
 			index = node.children[0];

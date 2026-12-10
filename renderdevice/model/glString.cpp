@@ -16,7 +16,7 @@
  * =====================================================================================
  */
 
-#include <alice/renderdevice/render/glString.h>
+#include <renderdevice/render/glString.h>
 #include <string.h>
 #include <GL/gl.h>
 

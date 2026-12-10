@@ -16,7 +16,7 @@
  * =====================================================================================
  */
 
-#include <alice/renderdevice/render/renderMD2.h>
+#include <renderdevice/render/renderMD2.h>
 #include <memory.h>
 #include <GL/gl.h>
 

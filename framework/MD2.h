@@ -7,12 +7,12 @@
 
 #ifndef MD2_H_
 #define MD2_H_
-#include <alice/types.h>
+#include <framework/types.h>
 
-#include <alice/MD2headers.h>
-#include <alice/math/vector.h>
-#include <alice/math/obb.h>
-#include <alice/object.h>
+#include <framework/MD2headers.h>
+#include <math/include/vector.h>
+#include <math/include/obb.h>
+#include <framework/object.h>
 
 #include <string>
 

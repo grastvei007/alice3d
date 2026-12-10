@@ -2,8 +2,8 @@
 #ifndef RENDER_POLYGON_H
 #define RENDER_POLYGON_H
 
-#include <alice/types.h>
-#include <alice/math/polygon.h>
+#include <framework/types.h>
+#include <math/include/polygon.h>
 
 ALICE_BEGIN
 

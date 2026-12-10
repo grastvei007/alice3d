@@ -8,12 +8,12 @@
 #ifndef RENDERMODEL_HPP_
 #define RENDERMODEL_HPP_
 
-#include <alice/types.h>
-#include <alice/obj.h>
-#include <alice/renderdevice/render/renderPolygon.h>
-#include <alice/renderdevice/render/shadowvolume.h>
-#include <alice/renderdevice/render/light.h>
-#include <alice/Bitfields.h>
+#include <framework/types.h>
+#include <framework/obj.h>
+#include <renderdevice/render/renderPolygon.h>
+#include <renderdevice/render/shadowvolume.h>
+#include <renderdevice/render/light.h>
+#include <framework/Bitfields.h>
 #include <fstream>
 
 

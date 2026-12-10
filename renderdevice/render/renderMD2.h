@@ -19,10 +19,10 @@
 #ifndef RENDER_MD2_H
 #define RENDER_MD2_H
 
-#include <alice/types.h>
-#include <alice/object.h>
-#include <alice/MD2.h>
-#include <alice/math/vector.h>
+#include <framework/types.h>
+#include <framework/object.h>
+#include <framework/MD2.h>
+#include <math/include/vector.h>
 
 ALICE_BEGIN
 

@@ -20,14 +20,14 @@
 #ifndef RECTANGLE2D_H
 #define RECTANGLE2D_H
 
-#include <alice/types.h>
-#include <alice/math/matrix4.h>
-#include <alice/renderdevice/render/renderPolygon.h>
-#include <alice/renderdevice/model/model.h>
-#include <alice/renderdevice/Skin.hpp>
+#include <framework/types.h>
+#include <math/include/matrix4.h>
+#include <renderdevice/render/renderPolygon.h>
+#include <renderdevice/model/model.h>
+#include <renderdevice/Skin.hpp>
 
-#include <alice/math/ray.h>
-#include <alice/math/plane.h>
+#include <math/include/ray.h>
+#include <math/include/plane.h>
 
 ALICE_BEGIN
 

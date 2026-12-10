@@ -17,7 +17,7 @@
  */
 
 
-#include <alice/renderdevice/render/shadowvolume.h>
+#include <renderdevice/render/shadowvolume.h>
 
 ALICE_BEGIN
 

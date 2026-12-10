@@ -18,7 +18,7 @@
 #ifndef ENVIRONMENT_H
 #define ENVIRONMENT_H
 
-#include <alice/types.h>
+#include <framework/types.h>
 
 ALICE_BEGIN
 

@@ -19,8 +19,8 @@
 #ifndef GLSTRING_H
 #define GLSTRING_H
 
-#include <alice/types.h>
-#include <alice/math/matrix.h>
+#include <framework/types.h>
+#include <math/include/matrix.h>
 
 ALICE_BEGIN
 

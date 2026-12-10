@@ -5,7 +5,7 @@
  *      Author: steini
  */
 
-#include <alice/renderdevice/Skin.hpp>
+#include <renderdevice/Skin.hpp>
 
 ALICE_BEGIN
 

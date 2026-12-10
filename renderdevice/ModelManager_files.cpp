@@ -16,15 +16,15 @@
  * =====================================================================================
  */
 
-#include <alice/renderdevice/RenderDevice.hpp>
+#include <renderdevice/RenderDevice.hpp>
 #include <string.h>
 #include <string>
 #include <fstream>
 #include <sstream>
 
 #include <vector>
-#include <alice/math/vector.h>
-#include <alice/renderdevice/render/vertex.h>
+#include <math/include/vector.h>
+#include <renderdevice/render/vertex.h>
 
 ALICE_BEGIN
 

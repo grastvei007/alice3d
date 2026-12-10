@@ -20,7 +20,7 @@
 #ifndef SHADOW_VOLUME
 #define SHADOW_VOLUME
 
-#include <alice/types.h>
+#include <framework/types.h>
 
 ALICE_BEGIN
 

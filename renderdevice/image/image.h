@@ -19,7 +19,7 @@
 #ifndef IMAGE_H
 #define IMAGE_H
 
-#include <alice/types.h>
+#include <framework/types.h>
 #include <iostream>
 
 ALICE_BEGIN

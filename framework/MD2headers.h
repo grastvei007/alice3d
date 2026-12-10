@@ -21,7 +21,7 @@
 #define MD2_HEADERS_H
 
 
-#include <alice/types.h>
+#include <framework/types.h>
 
 ALICE_BEGIN
 

@@ -7,8 +7,8 @@
 
 #ifndef SKIN_HPP_
 #define SKIN_HPP_
-#include <alice/types.h>
-#include <alice/obj.h>
+#include <framework/types.h>
+#include <framework/obj.h>
 
 #include <string>
 

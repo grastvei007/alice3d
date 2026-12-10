@@ -16,10 +16,10 @@
  * =====================================================================================
  */
 
-#include <alice/types.h>
-#include <alice/object.h>
-#include <alice/cube.h>
-#include <alice/renderdevice/render/renderPolygon.h>
+#include <framework/types.h>
+#include <framework/object.h>
+#include <framework/cube.h>
+#include <renderdevice/render/renderPolygon.h>
 
 
 

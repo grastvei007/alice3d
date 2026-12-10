@@ -17,9 +17,11 @@
  */
 
 
-#include <alice/renderdevice/Device.h>
+#include <renderdevice/Device.h>
 
 ALICE_BEGIN
+
+#if DEBUG
 
 void Device::DrawRay(const Ray &ray) const{
 
@@ -37,5 +39,7 @@ void Device::DrawRay(const Ray &ray, float L) const{
     glPopMatrix();
     glColor3f(1.0, 1.0, 1.0);
 }
+
+#endif
 
 ALICE_END

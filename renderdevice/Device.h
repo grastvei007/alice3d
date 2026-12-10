@@ -7,15 +7,15 @@
 
 #ifndef DEVICE_H_
 #define DEVICE_H_
-#include <alice/types.h>
+#include <framework/types.h>
 
-#include <alice/renderdevice/RenderDevice.hpp>
-#include <alice/renderdevice/model/rectangle.h>
-#include "SDL/SDL.h"
+#include <renderdevice/RenderDevice.hpp>
+#include <renderdevice/model/rectangle.h>
+#include <SDL/SDL.h>
 #include <GL/gl.h>
 #include <GL/glu.h>
-#include <Cg/cg.h>
-#include <Cg/cgGL.h>
+//#include <Cg/cg.h>
+//#include <Cg/cgGL.h>
 
 //#define USE_SHADDER 1
 

@@ -19,8 +19,8 @@
 #ifndef BMP_H
 #define BMP_H
 
-#include <alice/types.h>
-#include "image.h"
+#include <framework/types.h>
+#include <renderdevice/image/image.h>
 
 ALICE_BEGIN
 

@@ -17,7 +17,7 @@
  */
 
 
-#include <alice/renderdevice/render/light.h>
+#include <renderdevice/render/light.h>
 
 ALICE_BEGIN
 

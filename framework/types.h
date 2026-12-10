@@ -19,11 +19,11 @@
 #ifndef TYPES_H
 #define TYPES_H
 
-#include <alice/config/defines.h>
-#include <alice/config/compiler.h>
+#include <config/defines.h>
+#include <config/compiler.h>
 #include <stddef.h>
 
-#include <alice/Bitfields.h>
+#include <framework/Bitfields.h>
 
 ALICE_BEGIN
 

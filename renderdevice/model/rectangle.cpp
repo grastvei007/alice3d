@@ -16,11 +16,11 @@
  * =====================================================================================
  */
 
-#include <alice/renderdevice/model/rectangle.h>
-#include <alice/renderdevice/RenderDevice.hpp>
-#include <alice/math/vector.h>
+#include <renderdevice/model/rectangle.h>
+#include <renderdevice/RenderDevice.hpp>
+#include <math/include/vector.h>
 #include <iostream>
-#include <alice/math/epsilon.h>
+#include <math/include/epsilon.h>
 ALICE_BEGIN
 
 /** \brief Construct a default 2 dimensional rectangle.

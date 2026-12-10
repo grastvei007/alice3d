@@ -16,7 +16,7 @@
  * =====================================================================================
  */
 
-#include <alice/renderdevice/render/renderCube.h>
+#include <renderdevice/render/renderCube.h>
 
 ALICE_BEGIN
 

@@ -5,9 +5,9 @@
  *      Author: steini
  */
 
-#include <alice/renderdevice/RenderDevice.hpp>
-#include "image/bmp.h"
-#include "image/jpg.h"
+#include <renderdevice/RenderDevice.hpp>
+#include <renderdevice/image/bmp.h>
+#include <renderdevice/image/jpg.h>
 #include <GL/glu.h>
 #include <map>
 

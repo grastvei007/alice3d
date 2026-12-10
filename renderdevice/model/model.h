@@ -19,7 +19,7 @@
 #ifndef MODEL_H
 #define MODEL_H
 
-#include<alice/types.h>
+#include<framework/types.h>
 
 ALICE_BEGIN
 

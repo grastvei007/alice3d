@@ -20,9 +20,9 @@
 #ifndef CUBE_H
 #define CUBE_H
 
-#include <alice/types.h>
-#include <alice/math/polygon.h>
-#include <alice/object.h>
+#include <framework/types.h>
+#include <math/include/polygon.h>
+#include <framework/object.h>
 
 ALICE_BEGIN
 

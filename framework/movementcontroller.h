@@ -19,11 +19,11 @@
 #ifndef MOVEMENTCONTROLLER_H
 #define MOVEMENTCONTROLLER_H
 
-#include <alice/types.h>
-#include <alice/math/matrix4.h>
-#include <alice/math/vector.h>
-#include <alice/math/ray.h>
-#include <alice/math/quaternion.h>
+#include <framework/types.h>
+#include <math/include/matrix4.h>
+#include <math/include/vector.h>
+#include <math/include/ray.h>
+#include <math/include/quaternion.h>
 
 ALICE_BEGIN
 

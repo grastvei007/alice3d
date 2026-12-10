@@ -19,14 +19,14 @@
 #ifndef BSP_H
 #define BSP_H
 
-#include <alice/types.h>
+#include <framework/types.h>
 #include <string>
 
-#include <alice/bspheaders.h>
-#include <alice/bsp_objects.h>
-#include <alice/math/plane.h>
-#include <alice/math/ray.h>
-#include <alice/math/math.h>
+#include <framework/bspheaders.h>
+#include <framework/bsp_objects.h>
+#include <math/include/plane.h>
+#include <math/include/ray.h>
+#include <math/include/math.h>
 #include <vector>
 
 

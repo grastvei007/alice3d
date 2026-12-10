@@ -8,7 +8,7 @@
 #ifndef BITFIELDS_H_
 #define BITFIELDS_H_
 
-#include <alice/types.h>
+#include <framework/types.h>
 #include <iostream>
 ALICE_BEGIN
 

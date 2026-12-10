@@ -19,7 +19,7 @@
 #ifndef JPG_H
 #define JPG_H
 
-#include <alice/types.h>
+#include <framework/types.h>
 #include "image.h"
 
 ALICE_BEGIN

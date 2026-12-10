@@ -5,12 +5,12 @@
  *      Author: steini
  */
 
-#include <alice/renderdevice/RenderModel.hpp>
-#include <alice/renderdevice/RenderDevice.hpp>
-#include <alice/renderdevice/Skin.hpp>
+#include <renderdevice/RenderModel.hpp>
+#include <renderdevice/RenderDevice.hpp>
+#include <renderdevice/Skin.hpp>
 #include <memory.h>
 #include <iostream>
-#include <alice/renderdevice/render/vertex.h>
+#include <renderdevice/render/vertex.h>
 
 ALICE_BEGIN
 

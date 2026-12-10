@@ -20,9 +20,9 @@
 #ifndef BSP_OBJECTS_H
 #define BSP_OBJECTS_H
 
-#include <alice/types.h>
-#include <alice/math/plane.h>
-#include <alice/math/aabb.h>
+#include <framework/types.h>
+#include <math/include/plane.h>
+#include <math/include/aabb.h>
 
 ALICE_BEGIN
 

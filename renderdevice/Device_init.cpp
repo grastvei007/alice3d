@@ -5,15 +5,17 @@
  *      Author: steini
  */
 
-#include <alice/renderdevice/Device.h>
-#include <alice/math/vector.h>
-#include <alice/renderdevice/render/light.h>
-#include <alice/renderdevice/render/renderBsp.h>
-#include "cg/Shadder.h"
+#include <renderdevice/Device.h>
+#include <math/include/vector.h>
+#include <renderdevice/render/light.h>
+#include <renderdevice/render/renderBsp.h>
+//#include "cg/Shadder.h"
 
+/*
 static CGcontext CgContext;
 static CGprofile CgVertexProfile;
 static CGprofile CgFragmentProfile;
+*/
 //static CGparameter a;
 
 
@@ -545,6 +547,7 @@ bool Device::Set2DcoordinateSystem(){
 
 //
 void Device::InitCg(){
+#if 0 // No Cg at least for now
     CgContext = cgCreateContext();										// Create A New Context For Our Cg Program(s)
 
 	// Validate Our Context Generation Was Successful
@@ -592,6 +595,7 @@ void Device::InitCg(){
         return;
     }
     m_bUseShadder = true;*/
+#endif
 }
 
 void Device::SetEnvironment(const Bsp &bsp){

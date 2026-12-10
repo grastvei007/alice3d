@@ -5,10 +5,10 @@
  *      Author: steini
  */
 
-#include <alice/renderdevice/RenderDevice.hpp>
-#include <alice/renderdevice/render/renderCube.h>
-#include <alice/renderdevice/render/renderMD2.h>
-#include <alice/cube.h>
+#include <renderdevice/RenderDevice.hpp>
+#include <renderdevice/render/renderCube.h>
+#include <renderdevice/render/renderMD2.h>
+#include <framework/cube.h>
 
 ALICE_BEGIN
 

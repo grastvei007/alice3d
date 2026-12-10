@@ -5,7 +5,7 @@
  *      Author: steini
  */
 
-#include <alice/renderdevice/RenderModel.hpp>
+#include <renderdevice/RenderModel.hpp>
 #include <memory.h>
 #include <stdlib.h>
 #include <iostream>

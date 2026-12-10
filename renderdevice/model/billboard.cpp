@@ -16,8 +16,8 @@
  * =====================================================================================
  */
 
-#include <alice/renderdevice/model/billboard.h>
-#include <alice/renderdevice/RenderDevice.hpp>
+#include <renderdevice/model/billboard.h>
+#include <renderdevice/RenderDevice.hpp>
 #include <iostream>
 
 

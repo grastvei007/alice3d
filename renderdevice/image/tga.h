@@ -1,7 +1,7 @@
 #ifndef TGA_H
 #define TGA_H
 
-#include <alice/types.h>
+#include <framework/types.h>
 #include "image.h"
 
 #include <fstream>

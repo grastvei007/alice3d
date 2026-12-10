@@ -5,11 +5,11 @@
  *      Author: steini
  */
 
-#include <alice/renderdevice/Device.h>
-#include <alice/math/matrix4.h>
+#include "renderdevice/Device.h"
+#include <math/include/matrix4.h>
 
 //#include "cg/Shadder.h"
-#include <alice/renderdevice/render/light.h>
+#include <renderdevice/render/light.h>
 
 
 

@@ -8,23 +8,23 @@
 #ifndef RENDERDEVICE_HPP_
 #define RENDERDEVICE_HPP_
 
-#include <alice/types.h>
-#include <alice/obj.h>
+#include <framework/types.h>
+#include <framework/obj.h>
 
 #include <iostream>
 #include <vector>
 #include <map>
 
-#include <alice/renderdevice/Skin.hpp>
-#include <alice/renderdevice/RenderModel.hpp>
-#include <alice/renderdevice/render/glString.h>
-#include <alice/renderdevice/model/model.h>
-#include <alice/renderdevice/model/rectangle.h>
-#include <alice/renderdevice/render/environment.h>
-#include <alice/bsp.h>
-#include <alice/object.h>
+#include <renderdevice/Skin.hpp>
+#include <renderdevice/RenderModel.hpp>
+#include <renderdevice/render/glString.h>
+#include <renderdevice/model/model.h>
+#include <renderdevice/model/rectangle.h>
+#include <renderdevice/render/environment.h>
+#include <framework/bsp.h>
+#include <framework/object.h>
 
-#include <alice/math/matrix4.h>
+#include <math/include/matrix4.h>
 
 #if DEBUG
     #include <fstream>
@@ -180,7 +180,7 @@ protected:
 };
 
 
-#include <alice/renderdevice/Device.h>
+#include <renderdevice/Device.h>
 
 class ModelManager{
 public:

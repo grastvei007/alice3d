@@ -1,4 +1,4 @@
-#include <alice/renderdevice/render/renderPolygon.h>
+#include <renderdevice/render/renderPolygon.h>
 
 #include<iostream>
 #include <SDL/SDL_opengl.h>

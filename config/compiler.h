@@ -24,7 +24,7 @@
 #	else
 #		define COMPILER_TYPE  COMPILER_GNUC
 #	endif
-#   include <alice/config/compiler_gcc.h>
+#   include <config/compiler_gcc.h>
 #else
 #	define COMPILER_TYPE      COMPILER_UNKNOWN
 #endif

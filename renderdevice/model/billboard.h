@@ -19,9 +19,9 @@
 #ifndef BILLBOARD_H
 #define BILLBOARD_H
 
-#include <alice/types.h>
-#include <alice/renderdevice/model/model.h>
-#include <alice/math/vector.h>
+#include <framework/types.h>
+#include <renderdevice/model/model.h>
+#include <math/include/vector.h>
 
 ALICE_BEGIN
 

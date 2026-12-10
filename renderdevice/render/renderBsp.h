@@ -19,9 +19,9 @@
 #ifndef RENDER_BSH_H
 #define RENDER_BSP_H
 
-#include <alice/types.h>
-#include <alice/bsp.h>
-#include <alice/renderdevice/render/environment.h>
+#include <framework/types.h>
+#include <framework/bsp.h>
+#include <renderdevice/render/environment.h>
 
 ALICE_BEGIN
 
