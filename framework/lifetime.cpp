@@ -17,7 +17,7 @@
  */
 
 
-#include <alice/lifetime.h>
+#include <framework/lifetime.h>
 
 ALICE_BEGIN
 

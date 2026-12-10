@@ -16,7 +16,7 @@
  * =====================================================================================
  */
 
-#include<alice/object.h>
+#include<framework/object.h>
 
 ALICE_BEGIN
 

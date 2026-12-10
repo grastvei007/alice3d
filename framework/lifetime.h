@@ -18,7 +18,7 @@
 #ifndef LIFETIME_H
 #define LIFETIME_H
 
-#include <alice/types.h>
+#include <framework/types.h>
 #include <iterator>
 
 ALICE_BEGIN

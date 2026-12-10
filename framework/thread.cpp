@@ -17,7 +17,7 @@
  */
 
 
-#include <alice/thread.h>
+#include <framework/thread.h>
 
 #include <pthread.h>
 

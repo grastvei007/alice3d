@@ -16,9 +16,9 @@
  * =====================================================================================
  */
 
-#include <alice/movementcontroller.h>
-#include <alice/math/quaternion.h>
-
+#include <framework/movementcontroller.h>
+#include <math/include/quaternion.h>
+#include <math/include/math.h>
 #if DEBUG
     #include <iostream>
 #endif

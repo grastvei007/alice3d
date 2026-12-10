@@ -19,9 +19,9 @@
 #ifndef MOVEMENT_CONTROLLER_2D
 #define MOVEMENT_CONTROLLER_2D
 
-#include<alice/types.h>
-#include<alice/math/matrix4.h>
-#include <alice/math/vector.h>
+#include<framework/types.h>
+#include<math/include/matrix4.h>
+#include <math/include/vector.h>
 
 ALICE_BEGIN
 

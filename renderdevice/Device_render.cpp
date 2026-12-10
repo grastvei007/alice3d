@@ -5,13 +5,13 @@
  *      Author: steini
  */
 
-#include <alice/renderdevice/Device.h>
+#include <renderdevice/Device.h>
 #include <GL/gl.h>
 #include <GL/glu.h>
 #include <SDL/SDL.h>
 #include <SDL/SDL_opengl.h>
-#include <alice/renderdevice/render/light.h>
-#include <alice/renderdevice/render/vertex.h>
+#include <renderdevice/render/light.h>
+#include <renderdevice/render/vertex.h>
 ALICE_BEGIN
 
 void Device::ActivateLight(alice_lights l){

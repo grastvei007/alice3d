@@ -17,8 +17,8 @@
  */
 
 
-#include <alice/NewDelete.h>
-#include <alice/Malloc.h>
+#include <framework/NewDelete.h>
+//#include <framework/Malloc.h>
 #include <iostream>
 #include <cstdlib>
 

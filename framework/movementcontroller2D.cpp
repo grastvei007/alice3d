@@ -15,9 +15,9 @@
  *
  * =====================================================================================
  */
-#include <alice/movementcontroller2D.h>
-#include <alice/math/vector.h>
-#include <alice/math/quaternion.h>
+#include <framework/movementcontroller2D.h>
+#include <math/include/vector.h>
+#include <math/include/quaternion.h>
 #include <iostream>
 
 ALICE_BEGIN

@@ -1,4 +1,4 @@
-#include<alice/objectNoMotion.h>
+#include<framework/objectNoMotion.h>
 
 ALICE_BEGIN
 
@@ -17,7 +17,7 @@ void ObjectNoMotion::Draw(){
 }
 
 void ObjectNoMotion::SetRenderID(int id){
-    m_renderID = id;
+    SetRenderID(id);
 }
 
 

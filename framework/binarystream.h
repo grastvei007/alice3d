@@ -19,8 +19,8 @@
 #ifndef BINARYSTREAM_H
 #define BINARYSTREAM_H
 
-#include <alice/types.h>
-#include <alice/Bitfields.h>
+#include <framework/types.h>
+#include <framework/Bitfields.h>
 
 #include <iostream>
 #include <fstream>

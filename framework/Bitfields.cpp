@@ -5,7 +5,7 @@
  *      Author: steini
  */
 
-#include <alice/Bitfields.h>
+#include <framework/Bitfields.h>
 ALICE_BEGIN
 
 Bitfields::Bitfields(){

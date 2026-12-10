@@ -16,8 +16,8 @@
  * =====================================================================================
  */
 
-#include <alice/camera.h>
-#include <alice/math/matrix4.h>
+#include <framework/camera.h>
+#include <math/include/matrix4.h>
 
 ALICE_BEGIN
 

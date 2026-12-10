@@ -16,8 +16,8 @@
  * =====================================================================================
  */
 
-#include <alice/camera.h>
-#include <alice/math/quaternion.h>
+#include <framework/camera.h>
+#include <math/include/quaternion.h>
 
 
 ALICE_BEGIN

@@ -5,7 +5,7 @@
  *      Author: steini
  */
 
-#include <alice/MD2.h>
+#include <framework/MD2.h>
 #include <fstream>
 #include <stdlib.h>
 #include <memory.h>

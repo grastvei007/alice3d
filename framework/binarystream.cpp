@@ -16,7 +16,7 @@
  * =====================================================================================
  */
 
-#include <alice/binarystream.h>
+#include <framework/binarystream.h>
 
 #include <memory.h>
 

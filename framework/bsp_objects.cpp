@@ -16,7 +16,7 @@
  * =====================================================================================
  */
 
-#include <alice/bsp_objects.h>
+#include <framework/bsp_objects.h>
 
 ALICE_BEGIN
 

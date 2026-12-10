@@ -17,7 +17,7 @@
  */
 
 
-#include <alice/cube.h>
+#include <framework/cube.h>
 
 ALICE_BEGIN
 

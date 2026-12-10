@@ -16,7 +16,7 @@
  * =====================================================================================
  */
 
- #include <alice/IO/GamePad.h>
+ #include <io/GamePad.h>
  #include <iostream>
  #include <stdio.h>
  #include <stdlib.h>

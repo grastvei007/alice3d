@@ -20,7 +20,7 @@
 #ifndef GAMEPAD_H
 #define GAMEPAD_H
 
-#include <alice/types.h>
+#include <framework/types.h>
 
 ALICE_BEGIN
 

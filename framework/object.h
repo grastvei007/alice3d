@@ -54,6 +54,8 @@ class ObjectScene : public Object,  public MovementController3D {
         virtual bool Collide(ObjectScene *obj, int *type);
         virtual void DoCollide(int type);
         virtual float GetRadius() const;
+
+        void setRenderId(int id) {m_renderID = id;}
     protected:
         int m_renderID;
         int m_objectID;

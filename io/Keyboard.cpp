@@ -5,9 +5,9 @@
  *      Author: steini
  */
 
-#include <alice/IO/Keyboard.h>
+#include <io/Keyboard.h>
 #include <iostream>
-#include "SDL/SDL.h"
+#include <SDL/SDL.h>
 
 ALICE_BEGIN
 

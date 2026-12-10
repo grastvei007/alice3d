@@ -7,8 +7,8 @@
 
 #ifndef KEYBOARD_H_
 #define KEYBOARD_H_
-#include <alice/types.h>
-#include <alice/IO/Keys.h>
+#include <framework/types.h>
+#include <io/Keys.h>
 
 ALICE_BEGIN
 

@@ -43,6 +43,7 @@ add_library(renderdevice SHARED
     Device_info.cpp
     Device_init.cpp
     Device_init2D.cpp
+    Device_render.cpp
     Device_render2D.cpp
     Device_render3D.cpp
     Device_shadow.cpp
@@ -64,7 +65,7 @@ add_library(renderdevice SHARED
 
     image/bmp.cpp
     image/jpeg.cpp
-    image/jpg.h
+    image/jpg.cpp
     image/tga.cpp
 
     model/billboard.cpp
@@ -79,3 +80,6 @@ add_library(renderdevice SHARED
     model/shadowvolume.cpp
     model/Skin.cpp
 )
+
+target_link_libraries(renderdevice PRIVATE SDL GL GLU glut jpeg pthread)
+target_link_libraries(renderdevice PRIVATE framework)
