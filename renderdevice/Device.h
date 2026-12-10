@@ -115,7 +115,7 @@ protected:
 	void ReleaseSkin(int id) const;
 
 	void DrawObjectVertexArray(int id);
-	Device();
+    Device(RenderDeviceType type);
 	SDL_Surface *surface;
 
 protected:

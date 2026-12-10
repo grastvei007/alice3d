@@ -15,7 +15,7 @@
 
 ALICE_BEGIN
 
-Device::Device() {
+Device::Device(RenderDeviceType type) {
 	// TODO Auto-generated constructor stub
 	m_modelmanager = new ModelManager();
 	m_skinmanager = new SkinManager();
@@ -39,7 +39,14 @@ Device::Device() {
     m_environment = NULL;
 
    // InitShadder();
-   InitSDL();
+    if(type == RenderDeviceType::SDL)
+    {
+        InitSDL();
+    }
+    else if(type == RenderDeviceType::QT)
+    {
+
+    }
    InitGL();
    InitCg();
 }

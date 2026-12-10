@@ -33,6 +33,12 @@
 
 ALICE_BEGIN
 
+enum class RenderDeviceType
+{
+    SDL,
+    QT
+};
+
 class ModelManager;
 class SkinManager;
 class ShadderManager;
@@ -74,7 +80,7 @@ typedef struct a_viewport{
 class RenderDevice{
 public:
 	virtual void SetSize(int w, int h) =0;
-	static RenderDevice* Instance();
+    static RenderDevice* Instance(RenderDeviceType type = RenderDeviceType::SDL);
 
 	// init
 	virtual void Init() = 0;
