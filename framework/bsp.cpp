@@ -65,7 +65,7 @@ Bsp::~Bsp(){
     current data is replaced with the new file,
 
 **/
-#if DEBUG
+#ifndef NDEBUG
 bool Bsp::Load(const std::string &f){
     std::string filename =getenv("ALICE_DATADIR");
     filename.append(f);
