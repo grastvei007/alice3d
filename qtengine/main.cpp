@@ -1,0 +1,52 @@
+#include "engine.h"
+
+#include <QApplication>
+#include <QSurfaceFormat>
+#include <cstdlib>
+#include <string>
+#include <iostream>
+
+static void NormalizeDataDirEnv(){
+    // The alice libraries build asset paths as getenv("ALICE_DATADIR") + relative
+    // path (see framework/bsp.cpp, framework/MD2.cpp, renderdevice/SkinManager.cpp,
+    // renderdevice/image/bmp.cpp, framework/filename.cpp), so the env var MUST end
+    // with a '/'. Normalize it once here instead of patching every loader.
+    const char *datadir = getenv("ALICE_DATADIR");
+    if(!datadir){
+        std::cerr << "warning: ALICE_DATADIR is not set; asset paths will be relative" << std::endl;
+        return;
+    }
+    std::string dir(datadir);
+    if(dir.back() != '/'){
+        dir += '/';
+        setenv("ALICE_DATADIR", dir.c_str(), 1);
+    }
+}
+
+int main(int argc, char *argv[])
+{
+    NormalizeDataDirEnv();
+
+    QApplication app(argc, argv);
+
+    // The alice renderdevice library (Device_render.cpp, renderBsp.cpp, ...)
+    // is written entirely against the legacy fixed-function pipeline:
+    // glMatrixMode/glLoadMatrixf/glMultMatrixf, glEnableClientState,
+    // GL_TEXTURE_2D, GL_LIGHTING, glFrontFace(GL_CW), ...
+    // A core-profile context (3.3+) removes the fixed-function pipeline, so
+    // every draw call becomes a GL_INVALID_OPERATION no-op and nothing is
+    // rendered. Request a compatibility profile instead so the legacy GL
+    // calls used by the renderdevice are valid.
+    QSurfaceFormat format;
+    format.setProfile(QSurfaceFormat::CompatibilityProfile);
+    format.setDepthBufferSize(24);
+    format.setSamples(4);
+    QSurfaceFormat::setDefaultFormat(format);
+
+    alice::engine::Engine widget;
+    widget.resize(800, 600);               // SCR_WIDTH x SCR_HEIGHT from triangle.cpp
+    widget.setWindowTitle("Alice3D - Qt");
+    widget.show();
+
+    return app.exec();
+}
