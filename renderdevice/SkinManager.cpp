@@ -82,7 +82,7 @@ const Material& SkinManager::GetMaterial(int id) const{
     \param the filename to load.
     \return id to loaded texture.
 */
-#if DEBUG
+#ifndef NDEBUG
 int SkinManager::LoadTexture(const char *file){
     std::string f = getenv("ALICE_DATADIR");
     f.append(file);

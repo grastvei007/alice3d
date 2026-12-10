@@ -79,7 +79,7 @@ MD2::~MD2(){
 /** \brief Load a MD2 file.
 
 **/
-#if DEBUG
+#ifndef NDEBUG
 int MD2::Load(const std::string &f){
     std::string filename = getenv("ALICE_DATADIR");
     filename.append(f);
