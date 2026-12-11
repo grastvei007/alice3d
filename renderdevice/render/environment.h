@@ -35,13 +35,15 @@ ALICE_BEGIN
 
 class Environment{
     public:
+        Environment() = default;
+        virtual ~Environment() = default;
+
         /** \brief Render the environment from the view of the camera.
 
             @param &camera the view matrix for the camera.
 
         **/
         virtual void Draw(const Matrix4 &camera) = 0;
-
 };
 
 ALICE_END
