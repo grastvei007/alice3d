@@ -37,71 +37,71 @@ class Device : public RenderDevice {
 public:
 
 	virtual ~Device();
-	void SetSize(int w, int h);
+    void SetSize(int w, int h) override;
 
 	//initialization.
-	void Init();
-	void InitSDL();
-	void InitGL();
-	void InitCg();
-	void InitStage(float FOV, ALICE_VIEWPORT *vp, int stage);
+    void Init() override;
+    void InitSDL() override;
+    void InitGL() override;
+    void InitCg() override;
+    void InitStage(float FOV, ALICE_VIEWPORT *vp, int stage) override;
 	//void InitShadder();
 
-	void Prepare2D();
+    void Prepare2D() override;
 
 	//information
-	void PrintInfo() const;
-	int GetPerspective() const;
-	int Width() const;
-	int Height() const;
+    void PrintInfo() const override;
+    int GetPerspective() const override;
+    int Width() const override;
+    int Height() const override;
 
-	void BuildVBO(int id);
+    void BuildVBO(int id) override;
 
 	//setup
-	void SetPerspective(perspectiv_types p, const Matrix4 &mtx);
-	void SetViewPort(ALICE_VIEWPORT *vp, int stage);
-	void SetViewPort(int stage);
-	bool SetView3D(const Vector3 &vcRight, const Vector3 &vcUp, const Vector3 &vcDir, const Vector3 &vcPoint);
-	bool SetViewLookAt(const Vector3 &vcPos, const Vector3 &vcPoint, const Vector3 &vcWorldUp);
-	void SetClippingPlanes(float near, float far);
-	bool SetMode(perspectiv_types mode, int stage);
-	bool Set2DcoordinateSystem();
-	void CalculatePerspectiveMatrix(float FOV, float aspect, Matrix4 *pMatrix);
-	void CalculateOrthographicMatrix(float left, float right, float top, float bottom,float zNear, float zFar, Matrix4 *pMatrix);
+    void SetPerspective(perspectiv_types p, const Matrix4 &mtx) override;
+    void SetViewPort(ALICE_VIEWPORT *vp, int stage) override;
+    void SetViewPort(int stage) override;
+    bool SetView3D(const Vector3 &vcRight, const Vector3 &vcUp, const Vector3 &vcDir, const Vector3 &vcPoint) override;
+    bool SetViewLookAt(const Vector3 &vcPos, const Vector3 &vcPoint, const Vector3 &vcWorldUp) override;
+    void SetClippingPlanes(float near, float far) override;
+    bool SetMode(perspectiv_types mode, int stage) override;
+    bool Set2DcoordinateSystem() override;
+    void CalculatePerspectiveMatrix(float FOV, float aspect, Matrix4 *pMatrix) override;
+    void CalculateOrthographicMatrix(float left, float right, float top, float bottom,float zNear, float zFar, Matrix4 *pMatrix) override;
 
-	void SetLight(alice_lights l, const Vector3 &pos, const Material *mtl = NULL);
-	void SetEnvironment(const Bsp &bsp);
+    void SetLight(alice_lights l, const Vector3 &pos, const Material *mtl = NULL) override;
+    void SetEnvironment(const Bsp &bsp) override;
 
-	void UseShadowMap();
-	void DeactivateShadowMap();
+    void UseShadowMap() override;
+    void DeactivateShadowMap() override;
 
 	// extensions
 	bool IsExtensionSupported(const char *extension);
 
 	//render.
 
-	void ActivateLight(alice_lights l);
-	void SetViewMatrix(const Matrix4 &mtx);
-	void SetCamera(const Matrix4 &orientation, const Vector3 &pos);
-    Camera& camera();
-	void BeginFrame();
-	void SetModelMatrix(const Matrix4 &mtx);
-	void DrawObject(int id);
-	void DrawEnvironment(const Vector3 &pos);
-	void DrawModel(Model *m);
-	void EndFrame();
+    void ActivateLight(alice_lights l) override;
+    void SetViewMatrix(const Matrix4 &mtx) override;
+    void SetCamera(const Matrix4 &orientation, const Vector3 &pos) override;
+    Camera& camera() override;
+    void BeginFrame() override;
+    void SetModelMatrix(const Matrix4 &mtx) override;
+    void DrawObject(int id) override;
+    void DrawEnvironment(const Vector3 &pos) override;
+    void DrawModel(Model *m) override;
+    void EndFrame() override;
 
     void renderFrame() override;
 
 	// render controll
-    void PushMatrix() const;
-	void MultMatrix(const Matrix4 &mtx);
-	void PopMatrix() const;
+    void PushMatrix() const override;
+    void MultMatrix(const Matrix4 &mtx) override;
+    void PopMatrix() const override;
 
-	ModelManager* GetModelManager() const;
-	SkinManager* GetSkinManager() const;
-	ShadderManager* GetShadderManager() const;
-	FontEngine*     GetFontEngine() const;
+    ModelManager* GetModelManager() const override;
+    SkinManager* GetSkinManager() const override;
+    ShadderManager* GetShadderManager() const override;
+    FontEngine*     GetFontEngine() const override;
 
 #if DEBUG
     void DrawRay(const Ray &ray) const;
