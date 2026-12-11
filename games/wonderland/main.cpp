@@ -21,6 +21,7 @@
 
 #include "headers/main.h"
 #include <renderdevice/Skin.hpp>
+#include <renderdevice/modelmanager.h>
 
 int main(){
     Engine engine;

@@ -1,6 +1,7 @@
 #include<iostream>
 #include <framework/bsp.h>
 #include <renderdevice/RenderDevice.hpp>
+#include <renderdevice/modelmanager.h>
 #include <renderdevice/Skin.hpp>
 #include <renderdevice/model/rectangle.h>
 #include <framework/Bitfields.h>

@@ -16,13 +16,9 @@
  * =====================================================================================
  */
 
-#include <renderdevice/RenderDevice.hpp>
+#include <renderdevice/modelmanager.h>
 #include <string.h>
-#include <string>
-#include <fstream>
-#include <sstream>
 
-#include <vector>
 #include <math/include/vector.h>
 #include <renderdevice/render/vertex.h>
 #include <renderdevice/RenderModel.hpp>

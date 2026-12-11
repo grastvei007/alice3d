@@ -8,6 +8,7 @@
 #include <math/include/matrix4.h>
 #include <renderdevice/Skin.hpp>
 #include <framework/MD2.h>
+#include <renderdevice/modelmanager.h>
 
 static void NormalizeDataDirEnv(){
     // The alice libraries build asset paths as getenv("ALICE_DATADIR") + relative

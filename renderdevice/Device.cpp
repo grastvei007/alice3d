@@ -7,6 +7,7 @@
 
 #include "renderdevice/Device.h"
 #include <math/include/matrix4.h>
+#include <renderdevice/modelmanager.h>
 
 //#include "cg/Shadder.h"
 #include <renderdevice/render/light.h>

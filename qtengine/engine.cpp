@@ -4,6 +4,7 @@
 #include <framework/MD2.h>
 #include <framework/timer.h>
 #include <renderdevice/Skin.hpp>
+#include <renderdevice/modelmanager.h>
 
 namespace alice::engine{
 

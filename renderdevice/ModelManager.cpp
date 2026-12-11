@@ -5,7 +5,7 @@
  *      Author: steini
  */
 
-#include <renderdevice/RenderDevice.hpp>
+#include <renderdevice/modelmanager.h>
 #include <renderdevice/render/renderCube.h>
 #include <renderdevice/render/renderMD2.h>
 #include <framework/cube.h>

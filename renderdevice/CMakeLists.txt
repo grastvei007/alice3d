@@ -79,6 +79,7 @@ add_library(renderdevice SHARED
     model/renderPolygon.cpp
     model/shadowvolume.cpp
     model/Skin.cpp
+    modelmanager.h
 )
 
 target_link_libraries(renderdevice PRIVATE SDL GL GLU glut jpeg pthread)

@@ -20,6 +20,7 @@
 #include "bullet.h"
 #include "scene.h"
 #include <renderdevice/RenderDevice.hpp>
+#include <renderdevice/modelmanager.h>
 
 Player::Player(){
 

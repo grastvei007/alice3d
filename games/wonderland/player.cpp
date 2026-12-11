@@ -17,6 +17,7 @@
  */
 
 #include "headers/main.h"
+#include <renderdevice/modelmanager.h>
 
 Player::Player(){
 
