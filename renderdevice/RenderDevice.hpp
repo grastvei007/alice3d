@@ -35,6 +35,7 @@ class ObjectDrawable;
 class Skin;
 class RenderModel;
 class Obj;
+class Camera;
 
 enum class RenderDeviceType
 {
@@ -124,6 +125,7 @@ public:
 	// Set methods for camera view.
 	virtual void SetViewMatrix(const Matrix4 &mtx) = 0;
 	virtual void SetCamera(const Matrix4 &orientation, const Vector3 &pos) = 0;
+    virtual Camera& camera() = 0;
 
 	virtual void BeginFrame() = 0;
 	virtual void SetModelMatrix(const Matrix4 &mtx) = 0;

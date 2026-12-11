@@ -29,7 +29,7 @@ private:
     alice::RenderDevice &renderDevice_;
 
     bool                        m_running;
-    QTimer                     *m_frameTimer = nullptr; // replaces the SDL main loop
+    QTimer                     *frameTimer_ = nullptr; // replaces the SDL main loop
  //   Player                      m_player;
    // alice::RenderDevice                *m_renderdevice = nullptr;
 //    Keyboard                    *m_keyboard = nullptr;

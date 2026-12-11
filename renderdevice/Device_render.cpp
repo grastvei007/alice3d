@@ -37,6 +37,11 @@ void Device::SetCamera(const Matrix4 &orientation, const Vector3 &pos){
     glTranslatef( -pos[0], -pos[1], -pos[2] );
 }
 
+Camera &alice::Device::camera()
+{
+    return camera_;
+}
+
 
 void Device::BeginFrame(){
 

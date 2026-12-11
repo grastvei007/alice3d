@@ -5,7 +5,8 @@
 #include <cstdlib>
 #include <string>
 #include <iostream>
-
+#include <framework/camera.h>
+#include <math/include/matrix4.h>
 
 static void NormalizeDataDirEnv(){
     // The alice libraries build asset paths as getenv("ALICE_DATADIR") + relative
@@ -24,7 +25,8 @@ static void NormalizeDataDirEnv(){
     }
 }
 
-App::App(int argc, char *argv[]) : QApplication(argc, argv)
+App::App(int argc, char *argv[]) : QApplication(argc, argv),
+    bsp_("dade_rage/dAde_rage.bsp")
 {
     NormalizeDataDirEnv();
     // The alice renderdevice library (Device_render.cpp, renderBsp.cpp, ...)
@@ -47,4 +49,15 @@ App::App(int argc, char *argv[]) : QApplication(argc, argv)
     widget.show();*/
     mainWindow_.resize(1024, 800);
     mainWindow_.show();
+
+    LoadScene();
+    auto &camera = renderDevice_.camera();
+    camera.setPosition(0, 280, 492);
+    alice::Matrix4 id;
+    camera.setView(id);
+}
+
+void App::LoadScene()
+{
+    renderDevice_.SetEnvironment(bsp_);
 }
