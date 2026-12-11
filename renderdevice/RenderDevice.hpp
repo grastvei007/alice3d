@@ -160,11 +160,6 @@ protected:
 
 protected:
 	static RenderDevice *m_instance;
-
-	ModelManager *m_modelmanager;
-	SkinManager *m_skinmanager;
-	ShadderManager * m_shaddermanager;
-	FontEngine *m_fontengine;
 };
 
 

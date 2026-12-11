@@ -189,6 +189,11 @@ private:
     std::string m_renderer;
     std::string m_version;
 
+    ModelManager *m_modelmanager;
+    SkinManager *m_skinmanager;
+    ShadderManager * m_shaddermanager;
+    FontEngine *m_fontengine;
+
     // extensions
 
     // VBO
