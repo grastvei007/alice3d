@@ -70,6 +70,19 @@ void Device::EndFrame(){
 	SDL_GL_SwapBuffers();
 }
 
+void Device::renderFrame()
+{
+    BeginFrame();
+
+    SetCamera(camera_.rotation(), camera_.position());
+    if(m_environment)
+    {
+        DrawEnvironment( camera_.position());
+    }
+
+    EndFrame();
+}
+
 void Device::SetViewMatrix(const Matrix4 &mtx){
     if( m_perspective == ALICE_2D)
         m_view2D = mtx;

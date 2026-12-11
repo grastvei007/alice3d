@@ -91,6 +91,8 @@ public:
 	void DrawModel(Model *m);
 	void EndFrame();
 
+    void renderFrame() override;
+
 	// render controll
     void PushMatrix() const;
 	void MultMatrix(const Matrix4 &mtx);

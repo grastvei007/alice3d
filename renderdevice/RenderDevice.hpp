@@ -135,6 +135,8 @@ public:
 
 	virtual void EndFrame() = 0;
 
+    virtual void renderFrame() = 0;
+
 	// render control
 	virtual void PushMatrix() const = 0;
 	virtual void MultMatrix(const Matrix4 &mtx) = 0;

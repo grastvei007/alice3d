@@ -39,12 +39,7 @@ void RenderWidget::resizeGL(int w, int h)
 
 void RenderWidget::paintGL()
 {
-    renderDevice_.BeginFrame();
-
-    auto &camera = renderDevice_.camera();
-    renderDevice_.SetCamera(camera.rotation(), camera.position());
-    renderDevice_.DrawEnvironment( camera.position());
-
+    renderDevice_.renderFrame();
 
  /*   for(unsigned int i=0; i<objects.size(); i++){
         // std::cout << i << std::endl;
@@ -55,10 +50,6 @@ void RenderWidget::paintGL()
         m_renderdevice->PopMatrix();
     }*/
 
-    renderDevice_.EndFrame();
-    // On the SDL path EndFrame() calls SDL_GL_SwapBuffers(); with SDL
-    // uninitialized it is a safe no-op (returns -1). On Qt the buffer
-    // swap happens implicitly when paintGL() returns (double buffering).
 }
 
 void RenderWidget::keyPressEvent(QKeyEvent *event)
