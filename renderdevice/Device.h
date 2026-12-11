@@ -18,7 +18,7 @@
 //#include <Cg/cgGL.h>
 #include <renderdevice/RenderModel.hpp>
 #include <renderdevice/render/environment.h>
-
+#include <framework/camera.h>
 //#define USE_SHADDER 1
 
 ALICE_BEGIN
@@ -83,6 +83,7 @@ public:
 	void ActivateLight(alice_lights l);
 	void SetViewMatrix(const Matrix4 &mtx);
 	void SetCamera(const Matrix4 &orientation, const Vector3 &pos);
+    Camera& camera();
 	void BeginFrame();
 	void SetModelMatrix(const Matrix4 &mtx);
 	void DrawObject(int id);
@@ -131,7 +132,36 @@ protected:
     void SetupVBO();
     void SetupFBO();
 
-protected:
+private:
+    ALICE_VIEWPORT m_vp[4];
+    // putting in more matrix stuff.
+    Matrix4 m_view2D;
+    Matrix4 m_view3D;
+    Matrix4 m_proj2D;
+    Matrix4 m_projP[4]; // perspective
+    Matrix4 m_projO[4]; // orto
+    Matrix4 m_world;
+    Matrix4 m_viewProj; // combo 3D
+    Matrix4 m_worldViewProj; // combo 3D
+
+    int m_stage; // render stage 0-3
+    int m_width;
+    int m_height;
+    float m_near;
+    float m_far;
+    bool m_running;
+    perspectiv_types m_mode;
+
+    Matrix4 m_viewmatrix;
+    Matrix4 m_modelMatrix;
+
+    // 2D
+    Matrix4 m_projection2D;
+
+    render_types m_rendermode;
+    perspectiv_types m_perspective;
+
+    Camera camera_{m_view3D};
     bool m_lightON;
     bool m_useFBO;
     bool m_VBOsupport;

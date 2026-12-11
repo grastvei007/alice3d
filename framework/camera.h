@@ -21,62 +21,32 @@
 
 #include <framework/types.h>
 #include <framework/movement.h>
+#include <math/include/quaternion.h>
 
 ALICE_BEGIN
 
-/*
-class Camera : public Movement{
-    public:
+class Camera
+{
+public:
+    Camera(Matrix4 &viewMatrix);
 
-    protected:
-};*/
+    void setPosition(float x, float y, float z);
+    void setPosition(const Vector3 &position);
+    void setView(const Matrix4 &view);
 
+    const Matrix4 &rotation();
+    const Vector3 &position();
 
+private:
+    Matrix4 &viewMatrix_;
 
-/*
-class Camera{
-    public:
-        Camera();
-        virtual ~Camera();
-        virtual void Update(float elapsed_time);
-        virtual void RecalculateAxis();
-
-    protected:
-        Matrix4 m_view;
-        Vector3 m_initDirection;
-        Vector3 m_right;
-        Vector3 m_forward;
-
-        float m_forwardSpeed;
-        float m_rotX, m_rotY, m_rotZ;
-        int m_thrust;
-        int m_slide;
-        float m_maxforwardspeed;
-        float m_maxslidespeed;
-
-
+    Matrix4 position_;
+    Matrix4 view_;
+    Quaternion rotation_;
+    Vector3 pos_;
 };
 
 
-class CameraThirdPerson : public Camera{
-    public:
-        CameraThirdPerson();
-        virtual ~CameraThirdPerson();
-        void SetDistance(float dist);
-        void SetReferecePoint(float x, float y, float z);
-        void SetAngles(float alpha, float beta);
-
-        void Update(float et);
-
-    protected:
-        Point m_refPoint; // point the camera looks at.
-        float m_distance; // distance to target.
-        float m_alpha; // angle x-axis
-        float m_beta; // angle y-axis
-
-
-};
-*/
 ALICE_END
 
 #endif

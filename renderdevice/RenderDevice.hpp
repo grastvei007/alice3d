@@ -35,6 +35,7 @@ class ObjectDrawable;
 class Skin;
 class RenderModel;
 class Obj;
+class Camera;
 
 enum class RenderDeviceType
 {
@@ -124,6 +125,7 @@ public:
 	// Set methods for camera view.
 	virtual void SetViewMatrix(const Matrix4 &mtx) = 0;
 	virtual void SetCamera(const Matrix4 &orientation, const Vector3 &pos) = 0;
+    virtual Camera& camera() = 0;
 
 	virtual void BeginFrame() = 0;
 	virtual void SetModelMatrix(const Matrix4 &mtx) = 0;
@@ -150,34 +152,7 @@ public:
 protected:
 	RenderDevice(){};
 
-protected:
-    ALICE_VIEWPORT m_vp[4];
-	// putting in more matrix stuff.
-	Matrix4 m_view2D;
-	Matrix4 m_view3D;
-	Matrix4 m_proj2D;
-	Matrix4 m_projP[4]; // perspective
-	Matrix4 m_projO[4]; // orto
-	Matrix4 m_world;
-	Matrix4 m_viewProj; // combo 3D
-	Matrix4 m_worldViewProj; // combo 3D
 
-    int m_stage; // render stage 0-3
-	int m_width;
-	int m_height;
-	float m_near;
-	float m_far;
-	bool m_running;
-	perspectiv_types m_mode;
-
-	Matrix4 m_viewmatrix;
-	Matrix4 m_modelMatrix;
-
-    // 2D
-    Matrix4 m_projection2D;
-
-	render_types m_rendermode;
-	perspectiv_types m_perspective;
 
 protected:
 	static RenderDevice *m_instance;

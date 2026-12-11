@@ -21,30 +21,39 @@
 
 ALICE_BEGIN
 
-/*Camera::Camera() :
-    m_view(),
-    m_initDirection(0.0, 0.0, -1.0)
+
+Camera::Camera(Matrix4 &viewMatrix) :
+    viewMatrix_(viewMatrix)
 {
-    m_forwardSpeed = 5;
-    m_rotX = m_rotY = m_rotZ = 0.0;
-    m_right.Set(1.0, 0.0, 0.0);
-    m_forward.Set(0.0, 0.0, -1.0);
-    m_maxforwardspeed = 5.0;
-    m_maxslidespeed = 3.0;
 
 }
 
-Camera::~Camera(){
-
+void Camera::setPosition(float x, float y, float z)
+{
+    pos_.Set(x, y, z);
 }
 
-void Camera::Update(float et){
-
+void Camera::setPosition(const Vector3 &position)
+{
+    pos_ = position;
 }
 
-void Camera::RecalculateAxis(){
+void Camera::setView(const Matrix4 &view)
+{
+    view_ = view;
+}
 
-}*/
+const Matrix4 &Camera::rotation()
+{
+    return view_;
+}
+
+const Vector3 &Camera::position()
+{
+    return pos_;
+}
+
+
 
 ALICE_END
 
