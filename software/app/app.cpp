@@ -5,7 +5,6 @@
 #include <cstdlib>
 #include <string>
 #include <iostream>
-#include <framework/camera.h>
 #include <math/include/matrix4.h>
 
 static void NormalizeDataDirEnv(){
@@ -51,10 +50,6 @@ App::App(int argc, char *argv[]) : QApplication(argc, argv),
     mainWindow_.show();
 
     LoadScene();
-    auto &camera = renderDevice_.camera();
-    camera.setPosition(0, 280, 492);
-    alice::Matrix4 id;
-    camera.setView(id);
 }
 
 void App::LoadScene()

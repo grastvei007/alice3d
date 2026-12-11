@@ -33,6 +33,11 @@ void Camera::setPosition(float x, float y, float z)
     pos_.Set(x, y, z);
 }
 
+void Camera::setPosition(const Vector3 &position)
+{
+    pos_ = position;
+}
+
 void Camera::setView(const Matrix4 &view)
 {
     view_ = view;

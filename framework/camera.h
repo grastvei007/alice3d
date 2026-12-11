@@ -31,6 +31,7 @@ public:
     Camera(Matrix4 &viewMatrix);
 
     void setPosition(float x, float y, float z);
+    void setPosition(const Vector3 &position);
     void setView(const Matrix4 &view);
 
     const Matrix4 &rotation();
