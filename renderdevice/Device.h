@@ -7,9 +7,11 @@
 
 #ifndef DEVICE_H_
 #define DEVICE_H_
+#include <vector>
 #include <framework/types.h>
 
 #include <renderdevice/RenderDevice.hpp>
+#include <framework/object.h>
 #include <renderdevice/model/rectangle.h>
 #include <SDL/SDL.h>
 #include <GL/gl.h>
@@ -103,6 +105,8 @@ public:
     ShadderManager* GetShadderManager() const override;
     FontEngine*     GetFontEngine() const override;
 
+    void addObjectToScene(ObjectScene &object) override;
+
 #if DEBUG
     void DrawRay(const Ray &ray) const;
     void DrawRay(const Ray &ray, float L) const;
@@ -177,6 +181,8 @@ private:
     unsigned int m_shadowmapRBOid;
     bool m_useShadowMap;
     Environment *m_environment;
+
+    std::vector<ObjectScene> scene_;
 
     std::vector< std::string > m_extensions;
     std::string m_vendor;

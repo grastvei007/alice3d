@@ -36,7 +36,7 @@ int main(){
     //md2.Load("doom/Revenant/Revenant.md2");
 
     md2.Load("q2mdl-smoon/tris.md2");
-    int id = rd->GetModelManager()->AddModel( &md2 );
+    int id = rd->GetModelManager()->AddModel( md2 );
     ObjectDrawable *o = rd->GetModelManager()->GetObject( id );
     o->SetSkinId( skinid );
 

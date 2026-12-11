@@ -13,6 +13,8 @@
 #include <renderdevice/render/light.h>
 #include <renderdevice/render/vertex.h>
 #include <framework/object.h>
+#include <framework/movementcontroller.h>
+#include <framework/object.h>
 
 ALICE_BEGIN
 
@@ -78,6 +80,14 @@ void Device::renderFrame()
     if(m_environment)
     {
         DrawEnvironment( camera_.position());
+    }
+
+    for(auto &object : scene_)
+    {
+        PushMatrix();
+        MultMatrix(object.GetPosition());
+        DrawObject(object.GetRenderID());
+        PopMatrix();
     }
 
     EndFrame();
@@ -251,6 +261,11 @@ void Device::DrawModel(Model *m){
     }else if( model == CUBE ){
 //        DrawCube( (Cube*)m );
     }
+}
+
+void Device::addObjectToScene(ObjectScene &object)
+{
+    scene_.push_back(object);
 }
 
 ALICE_END

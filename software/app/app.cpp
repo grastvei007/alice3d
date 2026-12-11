@@ -6,6 +6,8 @@
 #include <string>
 #include <iostream>
 #include <math/include/matrix4.h>
+#include <renderdevice/Skin.hpp>
+#include <framework/MD2.h>
 
 static void NormalizeDataDirEnv(){
     // The alice libraries build asset paths as getenv("ALICE_DATADIR") + relative
@@ -55,4 +57,19 @@ App::App(int argc, char *argv[]) : QApplication(argc, argv),
 void App::LoadScene()
 {
     renderDevice_.SetEnvironment(bsp_);
+
+    alice::Skin skin;
+    skin.AddTexture( alice::ALICE_TEXTURE2D, "q2mdl-smoon/Ctf_b.jpg");
+    int skinid = renderDevice_.GetSkinManager()->AddSkin( skin );
+    alice::MD2 md2;
+    md2.Load("q2mdl-smoon/tris.md2");
+    int id = renderDevice_.GetModelManager()->AddModel( md2 );
+    md2.SetRenderId( id );
+    alice::ObjectDrawable *o = renderDevice_.GetModelManager()->GetObject( id );
+    o->SetSkinId( skinid );
+
+    //md2.SetRotation(0, 1.54,0);
+    md2.SetPosition(315, 200, 350);
+    md2.SetRotationSpeedZ(1.0);
+    renderDevice_.addObjectToScene(md2);
 }

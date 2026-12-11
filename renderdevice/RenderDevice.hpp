@@ -147,6 +147,8 @@ public:
 	virtual ShadderManager* GetShadderManager() const = 0;
 	virtual FontEngine*     GetFontEngine() const = 0;
 
+    virtual void addObjectToScene(ObjectScene &object) = 0;
+
 #if DEBUG
     virtual void DrawRay(const Ray &ray) const = 0;
     virtual void DrawRay(const Ray &ray, float L) const = 0;
@@ -175,7 +177,7 @@ public:
 	int AddModel(const char *Filename);
 	int AddModel(const Obj &obj);
 	//int AddModel(const Object *object, const Bitfields &properties);
-	int AddModel(const ObjectScene *object);
+    int AddModel(const ObjectScene &object);
 	RenderModel GetModel(int id);
 	ObjectDrawable* GetObject(int id);
 

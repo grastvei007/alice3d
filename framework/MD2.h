@@ -49,7 +49,7 @@ enum MD2_action{
 class MD2 : public ObjectScene{
 public:
 	MD2();
-	MD2(const MD2 &md2);
+    MD2(const MD2 &md2);
 	~MD2();
 
 	int Load(const std::string &filename);
@@ -59,9 +59,9 @@ public:
     int GetNumVertices() const;
     const Vec3* GetVerticeArray() const;
     const int* GetGlCommands() const;
-    float GetRadius() const;
-    bool Collide(ObjectScene *obj, int *type);
-    void DoCollide(int type);
+    float GetRadius() const override;
+    bool Collide(ObjectScene *obj, int *type) override;
+    void DoCollide(int type) override;
 protected:
     int     m_nVertices;
     int     m_nFrames;

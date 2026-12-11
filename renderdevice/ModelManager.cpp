@@ -43,22 +43,23 @@ ObjectDrawable* ModelManager::GetObject(int id){
     return m_objects[id];
 }
 
-int ModelManager::AddModel(const ObjectScene *object){
+int ModelManager::AddModel(const ObjectScene &object){
     int id = -1; // error
     ObjectDrawable *newobject = NULL;
     //RenderMD2 *md2;
-    switch( object->GetObjectId() ){
+    switch( object.GetObjectId() ){
         case ALICE_MD2 :
-                //md2 = dynamic_cast<MD2*>(object);
-                newobject = new RenderMD2( *(MD2*)object);
+        {
+                auto md2 = *dynamic_cast<MD2*>(const_cast<ObjectScene*>(&object));
+                newobject = new RenderMD2( md2);
             break;
-
+        }
         case ALICE_CUBE :
-            newobject = new RenderCube( *object );
+            newobject = new RenderCube( object );
             break;
 
         default :
-            std::cerr << "Unsupported object type: " << object->GetObjectId() << std::endl;
+            std::cerr << "Unsupported object type: " << object.GetObjectId() << std::endl;
             break;
     }
     if( newobject ){
