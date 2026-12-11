@@ -8,23 +8,14 @@
 #ifndef RENDERDEVICE_HPP_
 #define RENDERDEVICE_HPP_
 
-#include <framework/types.h>
-#include <framework/obj.h>
-
-#include <iostream>
 #include <vector>
 #include <map>
+#include <string>
 
-#include <renderdevice/Skin.hpp>
-#include <renderdevice/RenderModel.hpp>
-#include <renderdevice/render/glString.h>
-#include <renderdevice/model/model.h>
-#include <renderdevice/model/rectangle.h>
-#include <renderdevice/render/environment.h>
-#include <framework/bsp.h>
-#include <framework/object.h>
-
+#include <framework/types.h>
 #include <math/include/matrix4.h>
+//#include <framework/obj.h>
+
 
 #if DEBUG
     #include <fstream>
@@ -32,6 +23,18 @@
 
 
 ALICE_BEGIN
+
+
+
+class Material;
+class Bsp;
+class Model;
+class RenderModel;
+class ObjectScene;
+class ObjectDrawable;
+class Skin;
+class RenderModel;
+class Obj;
 
 enum class RenderDeviceType
 {
@@ -185,8 +188,6 @@ protected:
 	FontEngine *m_fontengine;
 };
 
-
-#include <renderdevice/Device.h>
 
 class ModelManager{
 public:

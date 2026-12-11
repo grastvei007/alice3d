@@ -9,6 +9,7 @@
 #include <renderdevice/render/renderCube.h>
 #include <renderdevice/render/renderMD2.h>
 #include <framework/cube.h>
+#include <renderdevice/RenderModel.hpp>
 
 ALICE_BEGIN
 

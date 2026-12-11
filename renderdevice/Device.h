@@ -16,6 +16,8 @@
 #include <GL/glu.h>
 //#include <Cg/cg.h>
 //#include <Cg/cgGL.h>
+#include <renderdevice/RenderModel.hpp>
+#include <renderdevice/render/environment.h>
 
 //#define USE_SHADDER 1
 

@@ -25,7 +25,7 @@
 #include <vector>
 #include <math/include/vector.h>
 #include <renderdevice/render/vertex.h>
-
+#include <renderdevice/RenderModel.hpp>
 ALICE_BEGIN
 
 

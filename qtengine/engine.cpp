@@ -3,6 +3,7 @@
 #include <QCloseEvent>
 #include <framework/MD2.h>
 #include <framework/timer.h>
+#include <renderdevice/Skin.hpp>
 
 namespace alice::engine{
 

@@ -6,10 +6,12 @@
  */
 
 #include <renderdevice/RenderDevice.hpp>
+#include <renderdevice/Skin.hpp>
 #include <renderdevice/image/bmp.h>
 #include <renderdevice/image/jpg.h>
 #include <GL/glu.h>
 #include <map>
+#include <fstream>
 
 #if DEBUG
     #include <stdio.h>

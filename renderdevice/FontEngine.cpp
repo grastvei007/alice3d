@@ -18,7 +18,7 @@
 
 
 #include <renderdevice/RenderDevice.hpp>
-
+#include <renderdevice/render/glString.h>
 
 ALICE_BEGIN
 

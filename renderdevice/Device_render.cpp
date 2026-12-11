@@ -12,6 +12,8 @@
 #include <SDL/SDL_opengl.h>
 #include <renderdevice/render/light.h>
 #include <renderdevice/render/vertex.h>
+#include <framework/object.h>
+
 ALICE_BEGIN
 
 void Device::ActivateLight(alice_lights l){
