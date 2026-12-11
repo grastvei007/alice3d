@@ -142,7 +142,7 @@ public:
 	virtual void MultMatrix(const Matrix4 &mtx) = 0;
 	virtual void PopMatrix() const = 0;
 
-	virtual ModelManager*   GetModelManager() const = 0;
+    virtual ModelManager&   GetModelManager() = 0;
 	virtual SkinManager*    GetSkinManager() const = 0;
 	virtual ShadderManager* GetShadderManager() const = 0;
 	virtual FontEngine*     GetFontEngine() const = 0;

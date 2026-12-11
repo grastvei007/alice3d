@@ -153,7 +153,7 @@ void Player::Fire(){
 
     bullet.Cube::SetRotation( m_controller->GetRotation() );
     RenderDevice *rd = rd->Instance();
-    int id = rd->GetModelManager()->AddModel( bullet );
+    int id = rd->GetModelManager().AddModel( bullet );
     bullet.SetRenderId( id);
     bullet.SetObjectID(100);
     Scene *scene = scene->Instance();

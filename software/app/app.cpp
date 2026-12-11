@@ -64,9 +64,9 @@ void App::LoadScene()
     int skinid = renderDevice_.GetSkinManager()->AddSkin( skin );
     alice::MD2 md2;
     md2.Load("q2mdl-smoon/tris.md2");
-    int id = renderDevice_.GetModelManager()->AddModel( md2 );
+    int id = renderDevice_.GetModelManager().AddModel( md2 );
     md2.SetRenderId( id );
-    alice::ObjectDrawable *o = renderDevice_.GetModelManager()->GetObject( id );
+    alice::ObjectDrawable *o = renderDevice_.GetModelManager().GetObject( id );
     o->SetSkinId( skinid );
 
     //md2.SetRotation(0, 1.54,0);

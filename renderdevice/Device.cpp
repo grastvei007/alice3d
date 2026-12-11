@@ -18,7 +18,6 @@ ALICE_BEGIN
 
 Device::Device(RenderDeviceType type) {
 	// TODO Auto-generated constructor stub
-	m_modelmanager = new ModelManager();
 	m_skinmanager = new SkinManager();
 	m_fontengine = NULL;
 	//m_shaddermanager = new Shadder();
@@ -53,7 +52,6 @@ Device::Device(RenderDeviceType type) {
 }
 
 Device::~Device() {
-	if(m_modelmanager) delete m_modelmanager;
 	if(m_skinmanager) delete m_skinmanager;
 	if(m_environment) delete m_environment;
 
@@ -81,7 +79,7 @@ void Device::SetSize(int w, int h){
 
 }
 
-ModelManager* Device::GetModelManager() const{
+ModelManager& Device::GetModelManager(){
 	return m_modelmanager;
 }
 

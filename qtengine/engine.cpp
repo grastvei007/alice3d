@@ -48,9 +48,9 @@ void Engine::initializeGL()
     int skinid = m_renderdevice->GetSkinManager()->AddSkin( skin );
     MD2 md2;
     md2.Load("q2mdl-smoon/tris.md2");
-    int id = m_renderdevice->GetModelManager()->AddModel( md2 );
+    int id = m_renderdevice->GetModelManager().AddModel( md2 );
     md2.SetRenderId( id );
-    ObjectDrawable *o = m_renderdevice->GetModelManager()->GetObject( id );
+    ObjectDrawable *o = m_renderdevice->GetModelManager().GetObject( id );
     o->SetSkinId( skinid );
 
     //md2.SetRotation(0, 1.54,0);

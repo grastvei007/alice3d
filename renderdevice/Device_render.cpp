@@ -119,7 +119,7 @@ void Device::PopMatrix() const{
 }
 
 void Device::DrawObject(int id){
-    ObjectDrawable *object = GetModelManager()->GetObject(id);
+    ObjectDrawable *object = GetModelManager().GetObject(id);
     switch( object->GetObjectId() ){
         case ALICE_CUBE :
                 DrawCube( object );
@@ -137,7 +137,7 @@ void Device::DrawObject(int id){
 
 void Device::DrawObjectTriangle(int id){
 //    std::cout << "kk2: " << id << std::endl;
-	RenderModel rm = this->GetModelManager()->GetModel(id);
+    RenderModel rm = this->GetModelManager().GetModel(id);
 	RenderPolygon **polygons = rm.GetPolygonList();
 	//std::cout << rm.GetNumberMeshes() << std::endl;
 

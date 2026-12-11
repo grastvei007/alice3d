@@ -11,6 +11,7 @@
 #include <framework/types.h>
 
 #include <renderdevice/RenderDevice.hpp>
+#include <renderdevice/modelmanager.h>
 #include <framework/object.h>
 #include <renderdevice/model/rectangle.h>
 #include <SDL/SDL.h>
@@ -100,7 +101,7 @@ public:
     void MultMatrix(const Matrix4 &mtx) override;
     void PopMatrix() const override;
 
-    ModelManager* GetModelManager() const override;
+    ModelManager& GetModelManager() override;
     SkinManager* GetSkinManager() const override;
     ShadderManager* GetShadderManager() const override;
     FontEngine*     GetFontEngine() const override;
@@ -189,7 +190,7 @@ private:
     std::string m_renderer;
     std::string m_version;
 
-    ModelManager *m_modelmanager;
+    ModelManager m_modelmanager;
     SkinManager *m_skinmanager;
     ShadderManager * m_shaddermanager;
     FontEngine *m_fontengine;
