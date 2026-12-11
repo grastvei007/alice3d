@@ -143,13 +143,22 @@ void Device::InitGL(){
     char *token = NULL;
 
     str = (char*)glGetString(GL_VENDOR);
-    m_vendor = str;
+    if(str)
+    {
+        m_vendor = str;
+    }
 
     str = (char*)glGetString(GL_RENDERER);
-    m_renderer = str;
+    if(str)
+    {
+        m_renderer = str;
+    }
 
     str = (char*)glGetString(GL_VERSION);
-    m_version = str;
+    if(str)
+    {
+        m_version = str;
+    }
 
     str = (char*)glGetString(GL_EXTENSIONS);
     if(str){
