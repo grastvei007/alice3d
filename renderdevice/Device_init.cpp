@@ -9,6 +9,7 @@
 #include <math/include/vector.h>
 #include <renderdevice/render/light.h>
 #include <renderdevice/render/renderBsp.h>
+#include <renderdevice/environment/renderheightmap.h>
 //#include "cg/Shadder.h"
 
 /*
@@ -610,6 +611,12 @@ void Device::InitCg(){
 void Device::SetEnvironment(const Bsp &bsp){
     if(m_environment) delete m_environment;
     m_environment = new RenderBsp( bsp );
+}
+
+void Device::setEnvironment(const HeightMap &heightMap)
+{
+    if(m_environment) delete m_environment;
+    m_environment = new RenderHeightMap( heightMap );
 }
 
 ALICE_END

@@ -36,6 +36,7 @@ class Skin;
 class RenderModel;
 class Obj;
 class Camera;
+class HeightMap;
 
 enum class RenderDeviceType
 {
@@ -117,6 +118,7 @@ public:
 
     virtual void SetLight(alice_lights l, const Vector3 &pos, const Material *mtl = NULL) = 0;
     virtual void SetEnvironment(const Bsp &bsp) = 0;
+    virtual void setEnvironment(const HeightMap& heightMap) = 0;
 
     virtual void UseShadowMap() = 0;
     virtual void DeactivateShadowMap() = 0;

@@ -58,9 +58,12 @@ App::App(int argc, char *argv[]) : QApplication(argc, argv),
 
 void App::LoadScene()
 {
-    renderDevice_.SetEnvironment(bsp_);
+    alice::HeightMap hm("heightmap/iceland_heightmap.png");
 
-    alice::Skin skin;
+    //renderDevice_.SetEnvironment(bsp_);
+    renderDevice_.setEnvironment(hm);
+
+    /*alice::Skin skin;
     skin.AddTexture( alice::ALICE_TEXTURE2D, "q2mdl-smoon/Ctf_b.jpg");
     int skinid = renderDevice_.GetSkinManager()->AddSkin( skin );
     alice::MD2 md2;
@@ -73,7 +76,7 @@ void App::LoadScene()
     //md2.SetRotation(0, 1.54,0);
     md2.SetPosition(315, 200, 350);
     md2.SetRotationSpeedZ(1.0);
-    renderDevice_.addObjectToScene(md2);
+    renderDevice_.addObjectToScene(md2);*/
 
-    alice::HeightMap hm("heightmap/iceland_heightmap.png");
+
 }

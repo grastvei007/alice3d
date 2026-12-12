@@ -74,6 +74,7 @@ public:
 
     void SetLight(alice_lights l, const Vector3 &pos, const Material *mtl = NULL) override;
     void SetEnvironment(const Bsp &bsp) override;
+    void setEnvironment(const HeightMap& heightMap) override;
 
     void UseShadowMap() override;
     void DeactivateShadowMap() override;
