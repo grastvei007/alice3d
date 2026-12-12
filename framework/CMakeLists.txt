@@ -58,5 +58,8 @@ add_library(framework SHARED
     objectNoMotion.cpp
     thread.cpp
     timer.cpp
+    heightmap.h heightmap.cpp
 
 )
+
+target_link_libraries(framework PRIVATE png)

@@ -9,6 +9,7 @@
 #include <renderdevice/Skin.hpp>
 #include <framework/MD2.h>
 #include <renderdevice/modelmanager.h>
+#include <framework/heightmap.h>
 
 static void NormalizeDataDirEnv(){
     // The alice libraries build asset paths as getenv("ALICE_DATADIR") + relative
@@ -73,4 +74,6 @@ void App::LoadScene()
     md2.SetPosition(315, 200, 350);
     md2.SetRotationSpeedZ(1.0);
     renderDevice_.addObjectToScene(md2);
+
+    alice::HeightMap hm("heightmap/iceland_heightmap.png");
 }
