@@ -80,6 +80,7 @@ add_library(renderdevice SHARED
     model/shadowvolume.cpp
     model/Skin.cpp
     modelmanager.h
+    environment/renderheightmap.h environment/renderheightmap.cpp
 )
 
 target_link_libraries(renderdevice PRIVATE SDL GL GLU glut jpeg pthread)
